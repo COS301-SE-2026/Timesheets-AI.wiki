@@ -56,7 +56,7 @@ Built by **Team Cybernauts** at the University of Pretoria as part of COS 301 Ca
 | Area | Technology |
 |------|------------|
 | **Frontend** | Angular 17+, Angular Material UI, TypeScript |
-| **Backend** | Java 17+, Spring Boot 3.4, Spring Security |
+| **Backend** | Java 17+, Spring Boot 3.5+, Spring Security |
 | **Database** | PostgreSQL 15, Flyway migrations |
 | **AI / ML** | Python 3.11+, FastAPI, PyTorch, TensorFlow |
 | **Auth** | JWT (stateless), Spring Security |
