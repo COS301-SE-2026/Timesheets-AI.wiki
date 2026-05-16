@@ -8,12 +8,14 @@
   <img src="https://img.shields.io/badge/status-active-E07830?style=for-the-badge" alt="Status"/>
   <img src="https://img.shields.io/badge/maintained-yes-E07830?style=for-the-badge" alt="Maintained"/>
   <img src="https://img.shields.io/github/contributors/COS301-SE-2026/Timesheets-AI?style=for-the-badge&color=0F4C91" alt="Contributors"/>
-  <img src="https://img.shields.io/github/last-commit/COS301-SE-2026/Timesheets-AI?style=for-the-badge&color=1A65BF&label=last%20commit" alt="Last Commit"/>
+  <img src="https://img.shields.io/github/last-commit/COS301-SE-2026/Timesheets-AI?style=for-the-badge&color=1A65BF&label=last%20commit" alt="Last Commit on Main"/>
 
-<img src="https://img.shields.io/github/issues-closed-raw/COS301-SE-2026/Timesheets-AI?style=for-the-badge&color=E07830&label=issues%20closed" alt="Issues Closed"/>
-
-<img src="https://img.shields.io/github/issues-raw/COS301-SE-2026/Timesheets-AI?style=for-the-badge&color=E07830" alt="Open Issues"/>
+<img src="https://img.shields.io/github/issues-raw/COS301-SE-2026/Timesheets-AI?style=for-the-badge&color=red" alt="Open Issues"/>
 </p>
+
+<img src="https://img.shields.io/github/issues-closed-raw/COS301-SE-2026/Timesheets-AI?style=for-the-badge&color=green&label=issues%20closed" alt="Issues Closed"/>
+
+
 
 <p align="center">
   <img src="https://img.shields.io/github/actions/workflow/status/COS301-SE-2026/Timesheets-AI/backend-ci.yml?branch=dev&label=backend%20build&style=for-the-badge&logo=githubactions&logoColor=white&color=0F4C91" alt="Backend Build"/>
