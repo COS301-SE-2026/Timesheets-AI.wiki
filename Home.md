@@ -45,6 +45,7 @@ Built by **Team Cybernauts** at the University of Pretoria as part of COS 301 Ca
 | [Use Cases](Use-Cases) | Functional use cases for the system |
 | [User Stories](User-Stories) | User stories by role |
 | [Architecture](Architecture) | System architecture and design models |
+| [Repository Links](Repository-Links) | GitHub links for project tracking |
 
 ## Repository Links
 
