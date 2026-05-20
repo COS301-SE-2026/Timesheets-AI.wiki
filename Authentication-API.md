@@ -17,3 +17,17 @@ Logged-out tokens are blacklisted in Redis.
 > **Content-Type:** `application/json`
 
 > **Accepted email domains:** `momentum.co.za`, `momentum.com`
+
+## Endpoints
+
+### Summary
+
+| Method | Endpoint | Auth Required | Status |
+|--------|----------|:---:|:---:|
+| `POST` | `/register` | No | Live |
+| `POST` | `/verify-email` | No | Live |
+| `POST` | `/login` | No | Live |
+| `POST` | `/logout` | Yes | Live |
+| `POST` | `/forgot-password` | No | Live |
+| `POST` | `/reset-password` | No | Post-demo |
+> The /reset-password field requires an smtp server. If completed by demo one, update this.
