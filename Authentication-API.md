@@ -12,11 +12,11 @@ The Momently auth API handles all user authentication using stateless JWT tokens
 Tokens are signed with HS384 and expire after **24 hours**.
 Logged-out tokens are blacklisted in Redis.
 
-> **Base URL:** `http://localhost:8080/api/auth`
+**Base URL:** `http://localhost:8080/api/auth`
 
-> **Content-Type:** `application/json`
+**Content-Type:** `application/json`
 
-> **Accepted email domains:** `momentum.co.za`
+**Accepted email domains:** `momentum.co.za`
 
 ## Endpoints
 
