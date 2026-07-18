@@ -89,8 +89,8 @@ Every feature writes to the same `ai_insights` table, tagged by type, so the ins
 
 | Feature | Status |
 |---|---|
-| Productivity Score | ON HOLD |
-| Anomaly Detection (train) | Not started |
+| Productivity Score | Completed |
+| Anomaly Detection (train) | On hold |
 | Anomaly Detection (check) | Not started |
 | Auto-Categorisation (train) | Not started |
 | Auto-Categorisation (suggest) | Not started |
