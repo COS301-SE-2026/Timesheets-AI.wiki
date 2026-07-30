@@ -45,3 +45,11 @@ Used in dashboards, analytics, project tracking, and productivity summaries.
 - Simple percentage binding
 - Reusable across multiple pages
 - Clean visual feedback for users
+
+
+## Best Practices
+
+- Keep progress values between 0 and 100.
+- Use clear labels so users understand what the progress represents.
+- Update the progress value dynamically as project data changes.
+- Use the component consistently across the application for a unified user experience.
