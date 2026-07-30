@@ -11,6 +11,8 @@ The Momently UI Kit is a reusable Angular component library designed to provide 
 | Progress Bar | Shows progress |
 | Header | Page header with actions |
 | Sidebar | Navigation menu |
+| Charts | Visualise Data |
+
 
 ### Core Components
 
@@ -30,3 +32,4 @@ Each component is documented on its own dedicated wiki page with:
 - Basic usage
 - Variants (if applicable)
 - Common use cases
+- Charts use import chart.js
