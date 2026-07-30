@@ -40,7 +40,7 @@ Creates a new user account and sends a verification email.
 
 **Rules**
 
-- Email must be `@momentum.co.za`
+- Email must be `@momentum.co.za` or `gmail.com`
 - Password must be at least 8 characters with one uppercase, one number, and one special character
 - Email must not already exist
 
