@@ -72,7 +72,7 @@ Built by **Team Cybernauts** at the University of Pretoria as part of COS 301 Ca
 | **Auth** | JWT (stateless), Spring Security |
 | **Infrastructure** | AWS (EC2, RDS, Amplify, S3), Docker |
 | **CI/CD** | GitHub Actions |
-| **Monitoring** | Prometheus, Grafana, UptimeRobot |
+| **Monitoring** | Prometheus, Grafana, Node Exporter, UptimeRobot|
 
 ## The Team
 
