@@ -41,7 +41,7 @@ Built by **Team Cybernauts** at the University of Pretoria as part of COS 301 Ca
 | Page | Description |
 |------|-------------|
 | [Home](Home) | Project overview and wiki index |
-| [User Manual](User-Manual) | How to use Momently as an end user |
+| [User Manual](./docs/demo-2/User-Manual.pdf) | How to use Momently as an end user |
 | [Use Cases](Use-Cases) | Functional use cases for the system |
 | [User Stories](User-Stories) | User stories by role |
 
