@@ -28,7 +28,7 @@
 
 <br/>
 
-Momently is an intelligent time-tracking and productivity insights platform built for Momentum Life's IT department. Where existing tools track hours, Momently understands them, surfacing AI-driven insights into where effort goes, flagging anomalies, integrating with Jira and GitHub, and giving managers the visibility they need to lead high-performing teams.
+Momently is an intelligent time-tracking and productivity insights platform built for Momentum Life's IT department. Where existing tools track hours, Momently understands them, surfacing AI-driven insights into where effort goes, flagging anomalies, integrating with Jira and GitHub, and giving managers the direction they need to lead high-performing teams.
 
 Built by **Team Cybernauts** at the University of Pretoria as part of COS 301 Capstone 2026.
 
